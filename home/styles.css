@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #080d24, #211442);
+}
+
+#logo {
+  width: 180px;
+  height: auto;
+  margin: 20px;
+}
